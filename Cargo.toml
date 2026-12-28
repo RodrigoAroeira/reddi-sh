@@ -1,5 +1,8 @@
 [package]
-name = "rsh"
+name = "reddi-sh"
+description = "A hibrid Rust shell"
+license-file = "LICENSE"
+repository = "https://github.com/RodrigoAroeira/reddish"
 version = "0.1.0"
 edition = "2024"
 
